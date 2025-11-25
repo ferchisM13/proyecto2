@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tecnología Viva 🚀</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <style>
+        /* CAMBIOS AQUI: Fondo un poco más interesante y fuente */
+        body {
+            background-color: #e9ecef; /* Gris más suave */
+            font-family: 'Inter', sans-serif; /* Fuente moderna */
+        }
+        /* Importar fuente de Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        .navbar {
+            background-color: #fff !important; /* Navbar blanca */
+            border-bottom: 1px solid #dee2e6; /* Borde sutil */
+        }
+        .main-content {
+            padding-top: 70px; /* Ajuste para la navbar fija */
+        }
+        /* Secciones con fondo de color */
+        .section-light-blue {
+            background-color: #e0f2f7; /* Un azul claro */
+            padding: 60px 0;
+        }
+        .section-light-green {
+            background-color: #e6ffed; /* Un verde claro */
+            padding: 60px 0;
+        }
+        .section-white {
+            background-color: #fff;
+            padding: 60px 0;
+        }
+        /* Tarjetas con sombra más pronunciada y bordes suaves */
+        .card {
+            border: none;
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08); /* Sombra más definida */
+            transition: transform 0.3s ease-in-out; /* Animación al pasar el mouse */
+        }
+        .card:hover {
+            transform: translateY(-5px); /* Pequeño levantamiento al pasar el mouse */
+        }
+        .card-img-top {
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            height: 200px; /* Altura fija para las imágenes de las tarjetas */
+            object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+        }
+        .display-4 {
+            font-weight: 600; /* Un poco más de peso para los títulos principales */
+        }
+        .lead {
+            font-weight: 300; /* Texto introductorio más ligero */
+        }
+        footer {
+            background-color: #343a40; /* Fondo oscuro para el footer */
+            color: #f8f9fa; /* Texto claro */
+        }
+        footer .text-muted {
+            color: #adb5bd !important; /* Texto un poco más claro para el copyright */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">💻 Tech.Vision</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-primary" aria-current="page" href="#">Inicio</a> </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.manageengine.com/latam/service-desk/gestion-de-servicios-ti-itsm.html?network=g&device=c&keyword=servicios%20ti&campaignid=12618082014&creative=641340684857&matchtype=e&adposition=&placement=&adgroup=121247055578&targetid=kwd-316224434579&location=9131522&gad_source=1&gad_campaignid=12618082014&gbraid=0AAAAAChOJffiHPhtLOXLNDHVB41nvDz05&gclid=EAIaIQobChMIz_ntw7O4kAMV-yXvAh1PfR7oEAAYASAAEgLkjvD_BwE">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.admaiorem.com/el-fortalecimiento-de-nuestra-red-de-contactos-en-el-sector-de-la-tecnologia/#:~:text=El%20networking%20se%20define%20como%20una%20filosof%C3%ADa,encontrar%20posibles%20colaboradores%2C%20socios%20estrat%C3%A9gicos%20y/o%20inversores.">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://es.wikipedia.org/wiki/Tecnolog%C3%AD" data-bs-toggle="modal" data-bs-target="#aboutModal">Acerca de</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+
+        <header class="section-white text-center py-5"> <div class="container">
+                <div class="row mb-4">
+                    <div class="col-12 col-md-10 offset-md-1">
+                        <h1 class="display-4 fw-light mb-3">El Futuro es Ahora: <span class="fw-bold text-primary">Innovación Constante</span></h1>
+                        <p class="lead text-muted">Explora la sinergia entre diseño minimalista y la tecnología más avanzada que moldea nuestro mundo. Simplicidad, eficiencia y visión.</p>
+                        <a href="#principios" class="btn btn-primary btn-lg mt-3 shadow-sm">Comenzar la Exploración</a> </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <img src="https://picsum.photos/seed/techheader/800/400" class="img-fluid rounded shadow-lg mt-4" alt="Tecnología abstracta">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section id="principios" class="section-light-blue py-5"> <div class="container">
+                <h2 class="text-center mb-5 fw-light text-dark">Pilares de la <strong class="fw-bold text-primary">Evolución</strong></h2>
+                
+                <div class="row g-4 mb-5">
+                    
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="https://picsum.photos/seed/ai/400/200" class="card-img-top" alt="Inteligencia Artificial">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-primary">Inteligencia Artificial</h5>
+                                <p class="card-text text-muted">Sistemas que aprenden y se adaptan. La clave para la automatización y la toma de decisiones complejas.</p>
+                                <a href="https://cloud.google.com/learn/what-is-artificial-intelligence?hl=es-419" class="btn btn-info btn-sm mt-2 shadow-sm">Ver Detalle</a> </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="https://picsum.photos/seed/quantum/400/200" class="card-img-top" alt="Computación Cuántica">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-primary">Computación Cuántica</h5>
+                                <p class="card-text text-muted">El poder de los Qubits abre puertas a cálculos inabordables para las máquinas actuales. Una revolución en la física y la informática.</p>
+                                <a href="https://www.cambridge.org/mx/universitypress/subjects/computer-science/algorithmics-complexity-computer-algebra-and-computational-g/quantum-computing-programmers?format=HB&isbn=9781009098175" class="btn btn-info btn-sm mt-2 shadow-sm">Ver Detalle</a> </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="https://picsum.photos/seed/blockchain/400/200" class="card-img-top" alt="Blockchain y Web3">
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-bold text-primary">Blockchain y Web3</h5>
+                                <p class="card-text text-muted">La descentralización como pilar de la nueva internet. Transparencia, seguridad y soberanía de datos para el usuario.</p>
+                                <a href="https://www.cloudflare.com/es-es/the-net/how-blockchain-web3/" class="btn btn-info btn-sm mt-2 shadow-sm">Ver Detalle</a> </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section-light-green py-5"> <div class="container">
+                <h2 class="text-center mb-5 fw-light text-dark">Nuestra Visión</h2>
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <img src="https://picsum.photos/seed/vision/600/400" class="img-fluid rounded shadow-lg" alt="Visión tecnológica">
+                    </div>
+                    <div class="col-md-6">
+                        <p class="lead">En "Tech.Vision", creemos que la tecnología debe ser accesible, intuitiva y, sobre todo, inspiradora. Nuestro enfoque se centra en cómo las innovaciones pueden mejorar la vida diaria y abrir nuevas posibilidades para el futuro.</p>
+                        <p class="text-muted">Nos esforzamos por simplificar conceptos complejos y presentarlos de una manera que invite a la exploración y el aprendizaje. Desde la robótica hasta la realidad aumentada, cada avance nos acerca a un mañana más inteligente.</p>
+                        <a href="https://www.waters.com/blog/es/visions-of-the-technological-fu" class="btn btn-outline-primary mt-3 shadow-sm">Descubre Más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container py-5"> <div class="row">
+                <div class="col-12">
+                    <div class="alert alert-primary text-center py-3" role="alert"> <h4 class="alert-heading">La tecnología no para</h4>
+                        <p class="mb-0">Siempre hay algo nuevo por descubrir y aprender. Mantente curioso.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="py-4 mt-5"> <div class="container text-center">
+            <span class="text-muted"> Desarrollado con <i class="bi bi-heart-fill text-danger"></i> y código.</span>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="aboutModalLabel">Acerca de Tech.Vision</h5> <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Este es un ejemplo de página web responsiva y moderna, construida con *Bootstrap 5*, demostrando el uso de sus componentes, sistema de grilla y un diseño más visual y colorido sobre el tema de la tecnología.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html
